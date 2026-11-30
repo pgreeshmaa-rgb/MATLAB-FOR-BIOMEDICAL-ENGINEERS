@@ -26,7 +26,9 @@ Display original and normalized images.
 If applicable, convert CT values using rescale slope/intercept.
 Apply an illustrative window.
 Draw an ROI and calculate mean, standard deviation, minimum and maximum.
+
 OUTPUT
+
 FIGURE 1: Original Synthetic CT-Like Image
 <img width="345" height="274" alt="image" src="https://github.com/user-attachments/assets/49e75181-c1ff-43fb-ab3f-623067a8899b" />
 
