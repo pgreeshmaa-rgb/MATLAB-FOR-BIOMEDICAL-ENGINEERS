@@ -1,14 +1,19 @@
 EXPERIMENT 7 Blood Pressure Regulation Models
+
 AIM
+
 To simulate simplified negative-feedback regulation of blood pressure and study disturbance rejection.
 
 INPUT
+
 No external dataset is required. Inputs are reference BP, initial BP, controller gain, time constant and disturbance.
 
 INPUT FILE / PARAMETERS
+
 File name/model: sample_ct.dcm
 
 THEORY / PRINCIPLE
+
 A feedback controller compares measured pressure with a desired reference. 
 The controller produces a compensatory signal. 
 A temporary disturbance demonstrates how the closed loop responds and returns toward the reference.
